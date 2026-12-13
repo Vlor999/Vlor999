@@ -7,38 +7,6 @@
             {
               "contributionDays": [
                 {
-                  "date": "2025-12-07",
-                  "contributionCount": 0
-                },
-                {
-                  "date": "2025-12-08",
-                  "contributionCount": 0
-                },
-                {
-                  "date": "2025-12-09",
-                  "contributionCount": 0
-                },
-                {
-                  "date": "2025-12-10",
-                  "contributionCount": 5
-                },
-                {
-                  "date": "2025-12-11",
-                  "contributionCount": 5
-                },
-                {
-                  "date": "2025-12-12",
-                  "contributionCount": 8
-                },
-                {
-                  "date": "2025-12-13",
-                  "contributionCount": 3
-                }
-              ]
-            },
-            {
-              "contributionDays": [
-                {
                   "date": "2025-12-14",
                   "contributionCount": 2
                 },
@@ -1696,7 +1664,15 @@
                 },
                 {
                   "date": "2026-12-12",
-                  "contributionCount": 9
+                  "contributionCount": 22
+                }
+              ]
+            },
+            {
+              "contributionDays": [
+                {
+                  "date": "2026-12-13",
+                  "contributionCount": 0
                 }
               ]
             }
